@@ -1,0 +1,29 @@
+{
+  "name": "interviewr",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm-run-all -p dev:backend dev:renderer dev:desktop",
+    "dev:backend": "npm --workspace apps/backend run dev",
+  "dev:renderer": "cross-env RENDERER_PORT=5173 npm --workspace apps/renderer run start -- --port 5173",
+    "dev:desktop": "npm --workspace apps/desktop run dev",
+    "build": "npm-run-all build:backend build:renderer build:desktop",
+    "build:backend": "npm --workspace apps/backend run build",
+    "build:renderer": "npm --workspace apps/renderer run build",
+    "build:desktop": "npm --workspace apps/desktop run build",
+    "test": "npm-run-all test:backend test:renderer test:desktop",
+    "test:backend": "npm --workspace apps/backend run test",
+    "test:renderer": "npm --workspace apps/renderer run test -- --watch=false",
+    "test:desktop": "npm --workspace apps/desktop run test",
+    "lint": "npm-run-all lint:backend lint:renderer lint:desktop",
+    "lint:backend": "npm --workspace apps/backend run lint",
+    "lint:renderer": "npm --workspace apps/renderer run lint",
+    "lint:desktop": "npm --workspace apps/desktop run lint"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "npm-run-all": "^4.1.5"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist-electron",
+  "module": "CommonJS",
+  "moduleResolution": "node",
+  "noEmit": false,
+  "verbatimModuleSyntax": false,
+  "allowImportingTsExtensions": false,
+  "moduleDetection": "auto",
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "types": ["node", "electron"],
+    "sourceMap": true
+  },
+  "include": ["electron/**/*.ts"]
+}

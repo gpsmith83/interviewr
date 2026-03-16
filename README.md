@@ -18,11 +18,24 @@ Interviewr is an Electron desktop app for role-specific AI interview practice.
 
 ## Status
 
-This repo currently contains planning docs and will also contain the application code.
+This repo contains planning docs and a scaffolded codebase:
 
-## Development (to be filled in once code exists)
+- `apps/renderer` — Angular renderer
+- `apps/desktop` — Electron desktop container
+- `apps/backend` — Node/TypeScript backend
 
-When the code scaffold is added, keep these scripts stable so agents and humans have a single golden path:
+## Development
+
+Run development commands from the **repo root** (recommended and expected):
+
+- `npm run dev` — starts backend + Angular dev server + Electron
+- `npm run lint`
+- `npm run test`
+- `npm run build`
+
+Notes:
+
+- Running `npm run dev` from `apps/desktop` alone isn’t expected to work unless the Angular dev server is already running.
 
 - `lint`
 - `test`
@@ -37,4 +50,4 @@ This repo includes `WORKFLOW.md` configured for the Linear project slug:
 
 Symphony uses `WORKFLOW.md` (YAML front matter + prompt template) to run per-issue coding sessions in isolated workspaces.
 
-> Note: the operator must provide `LINEAR_API_KEY` and a `SOURCE_REPO_URL` for workspace cloning.
+> Note: the operator must provide `LINEAR_API_KEY` for Linear access. `WORKFLOW.md` clones this repo via a fixed HTTPS URL.

@@ -1,0 +1,37 @@
+{
+  "name": "desktop",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+  "dev": "wait-on http://localhost:5173 && node ./electron/run-electron.cjs",
+  "build": "vite build && tsc -p tsconfig.electron.json && node ./electron/rename-electron-outputs.cjs",
+  "lint": "tsc -p tsconfig.electron.json --noEmit",
+  "test": "npm run -s lint && npm run -s build",
+    "electron": "electron .",
+    "package": "electron-builder"
+  },
+  "main": "electron/index.cjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.1.0",
+    "electron": "^41.0.2",
+    "electron-builder": "^26.8.1",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.0",
+    "wait-on": "^9.0.4"
+  },
+  "build": {
+    "appId": "com.interviewr.app",
+    "productName": "Interviewr",
+    "files": [
+      "dist/**",
+      "dist-electron/**",
+      "electron/**",
+      "package.json"
+    ],
+    "directories": {
+      "output": "release"
+    }
+  }
+}
