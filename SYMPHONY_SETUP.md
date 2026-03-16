@@ -55,3 +55,7 @@ Success looks like:
 - Repo is cloned into the workspace
 - Codex app-server launches
 - Agent produces a PR or at least makes the requested change with a clear completion note
+
+
+#### Note
+Maybe we can add a flow here that will automatically move from backlog to todo when a ticket has no blockers?
