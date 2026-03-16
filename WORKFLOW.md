@@ -4,13 +4,15 @@ tracker:
   project_slug: "interviewr-aa03cdb0682a"
   api_key: "$LINEAR_API_KEY"
   active_states:
-    - Todo
-    - In Progress
-    - Merging
-    - Rework
+  - Todo
+  - In Progress
+  - Merging
+  - Rework
   terminal_states:
-    - Completed
-    - Canceled
+  - Done
+  - Completed
+  - Canceled
+  - Duplicate
 polling:
   interval_ms: 30000
 workspace:
@@ -18,6 +20,11 @@ workspace:
 hooks:
   after_create: |
     git clone --depth 1 https://github.com/gpsmith83/interviewr.git .
+  before_run: |
+    npm install
+    npm run -s lint
+    npm run -s test
+    npm run -s build
   before_remove: |
     true
 agent:
