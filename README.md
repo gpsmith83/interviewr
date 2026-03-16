@@ -37,10 +37,39 @@ Notes:
 
 - Running `npm run dev` from `apps/desktop` alone isn’t expected to work unless the Angular dev server is already running.
 
-- `lint`
-- `test`
-- `build`
-- `dev`
+## Quickstart (tomorrow-you version)
+
+### 1) Install
+
+From repo root:
+
+```pwsh
+npm install
+```
+
+### 2) Sanity checks
+
+```pwsh
+npm run lint
+npm run test
+npm run build
+```
+
+### 3) Run the app
+
+```pwsh
+npm run dev
+```
+
+This starts:
+
+- backend on `http://localhost:8787`
+- Angular dev server on `http://localhost:5173`
+- Electron desktop app loading the Angular UI
+
+## Running Symphony (Elixir)
+
+See `SYMPHONY_SETUP.md` for the full step-by-step.
 
 ## Symphony / Linear automation
 
@@ -51,3 +80,8 @@ This repo includes `WORKFLOW.md` configured for the Linear project slug:
 Symphony uses `WORKFLOW.md` (YAML front matter + prompt template) to run per-issue coding sessions in isolated workspaces.
 
 > Note: the operator must provide `LINEAR_API_KEY` for Linear access. `WORKFLOW.md` clones this repo via a fixed HTTPS URL.
+
+Queueing work:
+
+- Keep issues in **`Backlog`** while they’re not ready for agents.
+- Move issues to **`Todo`** when you want Symphony to pick them up.

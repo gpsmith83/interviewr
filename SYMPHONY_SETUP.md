@@ -6,9 +6,10 @@ This repo includes `WORKFLOW.md` configured for Linear project slug `interviewr-
 
 This Linear project uses these statuses:
 
-- Active/workable: `Backlog`, `Planned`, `In Progress`, `Rework`
-- Handoff: `Human Review`, `Merging`
-- Terminal: `Completed`, `Canceled`
+- Backlog (agents should not run): `Backlog`
+- Active/workable (agents run): `Todo`, `In Progress`, `Merging`, `Rework`
+- Handoff (agents should not run): `Human Review`
+- Terminal: `Done`, `Completed`, `Canceled`, `Duplicate`
 
 ## What you need locally
 
