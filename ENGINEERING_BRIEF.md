@@ -77,3 +77,4 @@ This is the engineering handoff companion to `PRD.md`, `MVP_TECH_SPEC.md`, and `
 - `ARCHITECTURE.md` — Electron boundaries and security
 - `API_CONTRACTS.md` — backend endpoints and schemas
 - `BACKLOG.md` — epics and tickets
+- `WORKFLOW.md` — Symphony workflow contract (Linear polling + Codex app-server prompt)
